@@ -1,0 +1,5 @@
+node_modules
+dist
+grade-report.html
+.DS_Store
+*.log
